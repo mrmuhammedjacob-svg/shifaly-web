@@ -1,0 +1,738 @@
+{
+"S": {
+"core": {
+"n": "Core ruqya · about 10 min",
+"k": [
+"prep",
+"1:1",
+"2:255",
+"2:285",
+"112:1",
+"113:1",
+"114:1",
+"d:jibril",
+"d:bas",
+"close"
+]
+},
+"eye": {
+"n": "Evil eye and envy · about 15 min",
+"k": [
+"prep",
+"1:1",
+"2:255",
+"68:51",
+"18:39",
+"113:1",
+"114:1",
+"d:kids",
+"d:jibril",
+"d:wash",
+"close"
+]
+},
+"sihr": {
+"n": "Magic (sihr) · about 20 min",
+"k": [
+"prep",
+"1:1",
+"2:1",
+"2:102",
+"2:255",
+"7:117",
+"10:79",
+"20:65",
+"112:1",
+"113:1",
+"114:1",
+"d:jibril",
+"close"
+]
+},
+"heal": {
+"n": "Healing verses (ayat ash-shifa) · about 12 min",
+"k": [
+"prep",
+"1:1",
+"9:14",
+"10:57",
+"16:69",
+"17:82",
+"26:80",
+"41:44",
+"d:pain",
+"d:bas",
+"close"
+]
+},
+"calm": {
+"n": "Anxiety and waswasa · about 12 min",
+"k": [
+"prep",
+"1:1",
+"2:255",
+"21:87",
+"d:karb",
+"d:hamm",
+"d:waswas",
+"113:1",
+"114:1",
+"close"
+]
+},
+"full": {
+"n": "Full ruqya collection · about 40 min",
+"k": [
+"prep",
+"1:1",
+"2:1",
+"2:102",
+"2:163",
+"2:255",
+"2:285",
+"3:18",
+"7:54",
+"7:117",
+"10:79",
+"20:65",
+"23:115",
+"37:1",
+"46:29",
+"55:33",
+"59:21",
+"72:1",
+"112:1",
+"113:1",
+"114:1",
+"d:jibril",
+"d:bas",
+"close"
+]
+}
+},
+"PATHS": [
+{
+"id": "ill",
+"t": "I feel unwell or in pain",
+"s": "heal",
+"steps": [
+"See a doctor first and follow their treatment. The Prophet ﷺ said: “Seek treatment, O servants of Allah, for Allah has not created a disease without creating a cure for it” (Abu Dawud 3855).",
+"Put your hand where it hurts and say <i>Bismillāh</i> three times, then <i>aʿūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir</i> seven times (Muslim 2202).",
+"Recite al-Fatihah and the healing verses over yourself, blowing lightly into your palms and wiping over the area.",
+"Honey and black seed are sunnah remedies: “Black seed is a cure for every disease except death” (Bukhari 5688). Check with your doctor if you take medication.",
+"Give charity and make sincere supplication. Allah alone heals: “And when I am ill, it is He who cures me” (26:80)."
+],
+"dua": [
+"pain",
+"bas",
+"visit"
+]
+},
+{
+"id": "eye",
+"t": "I think it's the evil eye",
+"s": "eye",
+"steps": [
+"The evil eye is real: “If anything were to precede the decree, it would be the evil eye” (Muslim 2188). It is also not the explanation for every hardship, so stay balanced.",
+"Do the evil eye session over yourself daily: al-Fatihah, Ayat al-Kursi, al-Falaq and an-Nas, blowing lightly after each.",
+"If you know who may have caused it, ask them kindly to make wudu or wash, and pour that water over yourself (Muslim 2188; Ibn Majah 3509). Don't accuse anyone without certainty.",
+"Protect blessings: say <i>mā shā' Allāh, lā quwwata illā billāh</i> and ask Allah to bless what you admire. Be modest about sharing every blessing online.",
+"Keep up the morning and evening adhkar in the daily fortress."
+],
+"dua": [
+"admire",
+"wash",
+"jibril"
+]
+},
+{
+"id": "sihr",
+"t": "I suspect magic (sihr)",
+"s": "sihr",
+"steps": [
+"Magic harms only by Allah's permission: “They do not harm anyone through it except by permission of Allah” (2:102). Fear Allah, not the magician.",
+"Never go to a fortune-teller or “undo” magic with magic. Whoever believes a fortune-teller has disbelieved in what was revealed to Muhammad ﷺ (Abu Dawud 3904).",
+"Recite the sihr session daily, especially al-Baqarah in your home: the devil flees a house where it is recited (Muslim 780).",
+"Eating seven ʿAjwah dates in the morning protects from poison and magic that day (Bukhari 5445).",
+"If symptoms are severe, see a doctor and find a trustworthy practitioner using the checklist below. Be patient and keep your prayers."
+],
+"dua": [
+"bism",
+"kalimat",
+"quls3"
+]
+},
+{
+"id": "anx",
+"t": "Anxiety, sadness or intrusive thoughts",
+"s": "calm",
+"steps": [
+"Please also speak to a doctor or counsellor. Anxiety, depression and OCD (including religious OCD, often felt as waswasa) are real, common and treatable, and treatment does not conflict with faith.",
+"For whispering doubts, say <i>āmantu billāh</i>, seek refuge in Allah and stop engaging the thought (Bukhari 3276; Muslim 134). Arguing with the thought feeds it.",
+"Use the distress supplications daily, especially the supplication of Yunus.",
+"Keep your body cared for: sleep, movement, sunlight, food and people who support you.",
+"“Verily, in the remembrance of Allah do hearts find rest” (13:28)."
+],
+"dua": [
+"karb",
+"yunus",
+"hamm"
+]
+},
+{
+"id": "sleep",
+"t": "Nightmares or trouble sleeping",
+"s": "core",
+"steps": [
+"Sleep in a state of wudu, on your right side (Bukhari 247).",
+"Recite Ayat al-Kursi, the last two verses of al-Baqarah and the three Quls, blowing into your palms and wiping your body three times (Bukhari 5017).",
+"After a bad dream: spit lightly to your left three times, seek refuge from the devil, turn over, and tell no one (Muslim 2261). A good dream is from Allah; a bad dream is from the devil.",
+"Avoid screens and heavy meals late at night. If sleep problems persist, see a doctor."
+],
+"dua": [
+"sleep",
+"dream",
+"baqarah"
+]
+},
+{
+"id": "other",
+"t": "I'm helping someone else",
+"s": "core",
+"steps": [
+"Get their consent, and keep it dignified. With the opposite gender, a non-mahram must not be alone with them or touch them.",
+"Place your right hand on their head or the place of pain, recite, and blow lightly.",
+"For children, say <i>uʿīdhuka bi kalimātillāhit-tāmmah…</i> as the Prophet ﷺ did for his grandsons (Bukhari 3371).",
+"Encourage them to recite for themselves too. Their own sincere supplication is powerful.",
+"Keep them under medical care, especially children, the elderly and anyone with mental-health symptoms."
+],
+"dua": [
+"jibril",
+"kids",
+"visit"
+]
+},
+{
+"id": "protect",
+"t": "I just want protection",
+"s": "core",
+"steps": [
+"Guard the five daily prayers. They are your strongest shield.",
+"Do the morning and evening adhkar in the daily fortress below.",
+"Recite al-Baqarah at home regularly, even a portion each day (Muslim 780).",
+"Say <i>Bismillāh</i> when entering home, eating, and undressing, and before using the toilet.",
+"Stay away from sins and keep your home a place of Quran and remembrance of Allah."
+],
+"dua": [
+"bism",
+"quls3",
+"home"
+]
+}
+],
+"PROGS": [
+{
+"id": "found",
+"t": "Foundation",
+"d": 7,
+"s": "core",
+"w": "Build the habit: the core ruqya each day with your morning and evening fortress."
+},
+{
+"id": "heal7",
+"t": "Healing",
+"d": 7,
+"s": "heal",
+"w": "The healing verses and the Prophet's ﷺ supplications for pain, alongside your treatment."
+},
+{
+"id": "eye21",
+"t": "Evil eye",
+"d": 21,
+"s": "eye",
+"w": "Daily recitation against the eye and envy, with the Muʿawwidhat morning and evening."
+},
+{
+"id": "calm21",
+"t": "Calm heart",
+"d": 21,
+"s": "calm",
+"w": "Distress supplications and the Quran for anxiety and waswasa, alongside professional care."
+},
+{
+"id": "sihr40",
+"t": "Against sihr",
+"d": 40,
+"s": "sihr",
+"w": "The verses on magic daily, and a portion of al-Baqarah recited at home (Muslim 780)."
+},
+{
+"id": "full40",
+"t": "Full ruqya",
+"d": 40,
+"s": "full",
+"w": "The complete collection each day, about 40 minutes, for those with the time."
+}
+],
+"QZ": [
+{
+"k": "p",
+"q": "What is troubling you most?",
+"o": [
+[
+"ill",
+"I feel unwell or in pain"
+],
+[
+"eye",
+"I think it's the evil eye"
+],
+[
+"sihr",
+"I suspect magic (sihr)"
+],
+[
+"anx",
+"Anxiety, sadness or intrusive thoughts"
+],
+[
+"sleep",
+"Nightmares or trouble sleeping"
+],
+[
+"other",
+"I'm helping someone else"
+],
+[
+"protect",
+"I just want protection"
+]
+]
+},
+{
+"k": "len",
+"q": "How long has it been going on?",
+"o": [
+[
+"d",
+"A few days"
+],
+[
+"w",
+"A few weeks"
+],
+[
+"m",
+"Months or longer"
+],
+[
+"na",
+"Nothing yet, I want protection"
+]
+]
+},
+{
+"k": "doc",
+"q": "Have you spoken to a doctor about it?",
+"o": [
+[
+"y",
+"Yes"
+],
+[
+"n",
+"Not yet"
+],
+[
+"na",
+"It isn't a health matter"
+]
+]
+},
+{
+"k": "time",
+"q": "How much time can you give each day?",
+"o": [
+[
+"10",
+"About 10 minutes"
+],
+[
+"20",
+"About 20 minutes"
+],
+[
+"40",
+"40 minutes or more"
+]
+]
+}
+],
+"MIN": {
+"core": 10,
+"eye": 15,
+"sihr": 20,
+"heal": 12,
+"calm": 12,
+"full": 40
+},
+"P2G": {
+"ill": "heal7",
+"eye": "eye21",
+"sihr": "sihr40",
+"anx": "calm21",
+"sleep": "found",
+"other": "found",
+"protect": "found"
+},
+"NOTE": {
+"1:1": "Al-Fatihah is itself a ruqya. A companion recited it over a man stung by a scorpion and he recovered. The Prophet ﷺ asked, “How did you know it is a ruqya?” (Bukhari 5749).",
+"2:255": "The greatest verse of the Quran (Muslim 810). Whoever recites it before sleep has a guardian from Allah (Bukhari 2311).",
+"2:285": "Whoever recites these two verses at night, they will suffice him (Bukhari 5009).",
+"112:1": "Al-Ikhlas, al-Falaq and an-Nas: the Prophet ﷺ recited them over himself and blew lightly when ill (Bukhari 5735).",
+"2:1": "The devil flees from a house in which Surat al-Baqarah is recited (Muslim 780).",
+"2:102": "This verse speaks of magic and states it harms no one except by Allah's permission.",
+"7:117": "Musa's staff swallowing the sorcerers' illusions.",
+"10:79": "“Allah will expose its worthlessness. Allah does not amend the work of corrupters.”",
+"20:65": "“The magician will not succeed wherever he is.”",
+"68:51": "Many early scholars explained “make you slip with their eyes” as the evil eye.",
+"18:39": "What a believer should say when admiring a blessing.",
+"21:87": "The supplication of Yunus in the belly of the whale (Tirmidhi 3505)."
+},
+"ORD": [
+"1:1",
+"2:1",
+"2:102",
+"2:163",
+"2:255",
+"2:285",
+"3:18",
+"7:54",
+"7:117",
+"9:14",
+"10:57",
+"10:79",
+"16:69",
+"17:82",
+"18:39",
+"20:65",
+"21:87",
+"23:115",
+"26:80",
+"37:1",
+"41:44",
+"46:29",
+"55:33",
+"59:21",
+"68:51",
+"72:1",
+"112:1",
+"113:1",
+"114:1"
+],
+"TP": [
+{
+"t": "Subḥān Allāh",
+"ar": "سُبْحَانَ اللَّهِ",
+"n": 33
+},
+{
+"t": "Alḥamdulillāh",
+"ar": "الْحَمْدُ لِلَّهِ",
+"n": 33
+},
+{
+"t": "Allāhu akbar",
+"ar": "اللَّهُ أَكْبَرُ",
+"n": 34
+},
+{
+"t": "Astaghfirullāh",
+"ar": "أَسْتَغْفِرُ اللَّهَ",
+"n": 100
+},
+{
+"t": "Lā ilāha illallāh",
+"ar": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+"n": 100
+},
+{
+"t": "Lā ḥawla wa lā quwwata illā billāh",
+"ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+"n": 100
+},
+{
+"t": "Subḥānallāhi wa biḥamdih",
+"ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+"n": 100
+},
+{
+"t": "Ṣalawāt",
+"ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+"n": 10
+},
+{
+"t": "Free count",
+"ar": "",
+"n": 0
+},
+{
+"t": "Custom",
+"ar": "",
+"n": 99
+}
+],
+"BG": [
+[
+"First session",
+"Finished a ruqya session"
+],
+[
+"Morning fortress",
+"Completed the morning set"
+],
+[
+"Evening fortress",
+"Completed the evening set"
+],
+[
+"Guarded night",
+"Completed the bedtime set"
+],
+[
+"Night riser",
+"Completed the night set"
+],
+[
+"Three days",
+"A 3-day streak"
+],
+[
+"One week",
+"A 7-day streak"
+],
+[
+"Forty days",
+"A 40-day streak"
+],
+[
+"Ten sessions",
+"Finished 10 sessions"
+],
+[
+"1,000 remembrances",
+"Counted 1,000 on the tasbih"
+],
+[
+"Program week",
+"7 days done in a program"
+],
+[
+"Program complete",
+"Finished a whole program"
+]
+],
+"GOOD": [
+"Recites Quran and authentic supplications clearly, in Arabic you can follow",
+"Encourages you to recite for yourself and to rely on Allah",
+"Tells you to keep seeing your doctor and taking medication",
+"A mahram or family member is present throughout",
+"Asks a modest fee or none, with no pressure",
+"Does not claim to know the unseen or who caused your problem"
+],
+"BAD": [
+"Asks for your mother's name or your star sign",
+"Wants your hair, nails, clothing or photo",
+"Writes talismans, squares, numbers or symbols",
+"Mutters words you can't understand",
+"Gives amulets, threads or charms to wear or hang",
+"Names who “did it” or claims to know the unseen",
+"Asks you to sacrifice an animal or do strange rituals",
+"Wants to be alone with you, or touches you inappropriately",
+"Tells you to stop medication or avoid doctors",
+"Hits, chokes or physically harms you",
+"Pressures you into expensive packages or repeat sessions"
+],
+"FAQ": [
+[
+"Do I need a raqi, or can I do ruqya myself?",
+"You can and should do it yourself. Among the seventy thousand who enter Paradise without reckoning are “those who do not ask others for ruqya… and they put their trust in their Lord” (Bukhari 5705, Muslim 220). Asking a trustworthy person is still allowed. The Prophet ﷺ ordered ruqya for a girl affected by the eye (Bukhari 5739), but your own sincere recitation comes first."
+],
+[
+"Does ruqya replace medicine?",
+"No. The Prophet ﷺ commanded seeking treatment (Abu Dawud 3855) and himself used medicine and cupping. Ruqya and medical care work together."
+],
+[
+"How do I know if I have the evil eye, magic or a jinn issue?",
+"You often can't know for certain, and you don't need to. Lists of “symptoms” online overlap heavily with ordinary illness, stress and mental-health conditions. Self-diagnosing can cause fear and obsession. Recite ruqya for whatever is troubling you, see a doctor, and leave the unseen to Allah."
+],
+[
+"How long should I keep doing it?",
+"There is no set course. Keep a steady daily habit, even ten minutes, rather than exhausting marathon sessions. Consistency is beloved to Allah (Bukhari 6464)."
+],
+[
+"Can I recite over water, oil or honey?",
+"Many scholars, including past and present major scholars, permit reciting over water or oil and then drinking or applying it, with the companions' practice as support. It is a means, not a must, and must never be mixed with writing talismans."
+],
+[
+"Is it allowed to pay for ruqya?",
+"Yes, within reason. The companions accepted a payment after reciting al-Fatihah, and the Prophet ﷺ approved it, saying “the most deserving thing you take a wage for is the Book of Allah” (Bukhari 5737). Exploitative fees and pressure are a red flag."
+],
+[
+"What about amulets with Quran verses?",
+"Scholars differ on hanging Quran verses, and many forbid it to close the door to shirk. Charms, beads, eyes, threads and talismans with symbols are clearly forbidden: “Whoever hangs an amulet has committed shirk” (Ahmad 17422). Recite instead."
+],
+[
+"Can I do ruqya on my children or spouse?",
+"Yes. The Prophet ﷺ did ruqya for his grandsons (Bukhari 3371), and ʿAishah did ruqya for him (Bukhari 5735). Recite gently with your hand on their head and blow lightly."
+],
+[
+"Can I just listen to recorded ruqya?",
+"Recordings can help you learn and can bring calm, but they go alongside your own recitation, not instead of it. The ruqya of the Prophet ﷺ and his companions was recited by the person, or by someone present over them, with intention and supplication. Listen to learn, then recite yourself."
+],
+[
+"Can a woman on her period do ruqya?",
+"She can always recite the supplications and dhikr. On reciting Quran from memory during menses, scholars differ; many permit it, especially for a need such as ruqya. Ask a scholar you trust for your own case."
+]
+],
+"RQ": [
+"Allah says He remembers those who remember Him. When did I last remember Him with my heart, not only my tongue?",
+"He is near and answers. What have I been holding back from asking Him?",
+"What hardship in my life might be hiding a good I can't yet see?",
+"How can I use patience and prayer for the thing troubling me now?",
+"What would it look like to say “To Allah we belong and to Him we return” with real peace?",
+"Where am I letting sadness win, when Allah says I am uppermost if I truly believe?",
+"Who do I need to be gentler with, and what decision do I need to place my trust in Allah for?",
+"What one act of steadfastness can I keep today?",
+"What am I afraid of that Allah has already written, and how does that change the fear?",
+"Where have I started to lose hope in Allah's mercy?",
+"My heart finds rest in remembrance. How can I build more of it into today?",
+"What blessing have I not thanked Allah for recently?",
+"What good deed can I do today with sincere faith?",
+"Allah told Musa “I am with you, I hear and I see.” Where do I need to feel that today?",
+"How do I respond when people are harsh with me?",
+"Where am I striving for Allah, and where have I stopped?",
+"Can I remember Allah many times today, in the morning and evening?",
+"Is there a sin I think is too big for His forgiveness? He says not to despair.",
+"What do I want to call upon Allah for today, with certainty that He hears?",
+"What hardship might be connected to something I need to change in myself?",
+"He is closer to me than my jugular vein. How does that change how I speak and think?",
+"He is with me wherever I am. Where do I most need to remember that?",
+"How has Allah guided my heart through a past difficulty?",
+"Where do I need to fear Allah more, and trust Him for a way out?",
+"Allah has not abandoned me. What proof of His care can I see in my life right now?",
+"With every hardship comes ease. What ease is already here, alongside my difficulty?",
+"What burden am I carrying that I need to hand back to Allah in supplication?",
+"When Allah is mentioned, does my heart tremble? What would help it soften?",
+"Allah provides for every creature. What worry about provision can I let go of?",
+"How can I call upon Him in fear and in hope today?"
+],
+"FAM": [
+[
+"Consent and dignity",
+"Ask first, and explain what you will do. Keep them covered and comfortable. A man and a woman who are not mahram must never be alone together, and must not touch."
+],
+[
+"Prepare yourself",
+"Make wudu, renew your intention that healing is from Allah alone, and seek refuge from the devil. Your own sincerity matters more than any technique."
+],
+[
+"Recite over them",
+"Place your right hand on their head or on the place of pain, and recite al-Fatihah, Ayat al-Kursi, the last two verses of al-Baqarah and the three Quls (Bukhari 5735, 5749)."
+],
+[
+"Blow lightly",
+"After reciting, blow lightly with a little breath, as the Prophet ﷺ did over himself and as ʿAishah did over him (Bukhari 5016, 5735)."
+],
+[
+"Say the Prophet's ﷺ supplications",
+"Bismillāhi arqīk… (Muslim 2186), Allāhumma rabban-nās, adhhibil-ba's… (Muslim 2191), and As'alullāhal-ʿaẓīm… seven times (Abu Dawud 3106). All are in the duas section."
+],
+[
+"For children",
+"Say uʿīdhuka bi kalimātillāhit-tāmmah, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah, as the Prophet ﷺ did for al-Hasan and al-Husayn (Bukhari 3371). Keep it short, calm and loving."
+],
+[
+"Water and oil, if they wish",
+"You may recite over water for them to drink or wash with, or over oil to apply, which many scholars permit. Never add writing, symbols or anything unknown."
+],
+[
+"Help them help themselves",
+"Teach them the daily fortress and a short session to recite for themselves. Their own supplication to Allah is powerful, and it frees them from depending on anyone."
+],
+[
+"Keep up medical care",
+"Keep them under their doctor's care, especially children, older people and anyone with mental-health symptoms. “Seek treatment, for Allah has not created a disease without a cure” (Abu Dawud 3855)."
+]
+],
+"HB": [
+[
+"pray",
+"Five prayers on time"
+],
+[
+"morn",
+"Morning adhkar"
+],
+[
+"eve",
+"Evening adhkar"
+],
+[
+"quran",
+"Read the Quran"
+],
+[
+"dua",
+"A personal supplication"
+],
+[
+"ist",
+"Seek forgiveness"
+],
+[
+"give",
+"Charity or a kindness"
+],
+[
+"learn",
+"Learn something"
+],
+[
+"sleep",
+"Bedtime adhkar"
+]
+],
+"night": [
+{
+"id": "fear",
+"t": "Fear or disturbance in sleep",
+"ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+"tr": "Aʿūdhu bi kalimātillāhit-tāmmati min ghaḍabihi wa ʿiqābih, wa sharri ʿibādih, wa min hamazātish-shayāṭīni wa an yaḥḍurūn.",
+"en": "I seek refuge in the perfect words of Allah from His anger and His punishment, from the evil of His servants, and from the whisperings of the devils and from their coming to me. Taught for one who is startled in sleep.",
+"ref": "Abu Dawud 3893, Tirmidhi 3528",
+"n": 1,
+"v": ""
+},
+{
+"id": "dreamZ",
+"t": "After a bad dream",
+"ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+"tr": "Spit lightly to your left three times, say this three times, and turn onto your other side.",
+"en": "Do not tell anyone about it, and it will not harm you.",
+"ref": "Muslim 2261, 2262",
+"n": 3,
+"v": ""
+},
+{
+"id": "third",
+"t": "The last third of the night",
+"ar": "",
+"tr": "",
+"en": "“Our Lord descends every night to the lowest heaven when the last third of the night remains, saying: Who is calling upon Me, that I may answer him? Who is asking of Me, that I may give him? Who is seeking My forgiveness, that I may forgive him?” Pray two rakʿahs and ask Him for healing.",
+"ref": "Bukhari 1145, Muslim 758",
+"n": 1,
+"v": ""
+}
+]
+}
