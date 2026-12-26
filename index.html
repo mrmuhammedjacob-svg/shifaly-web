@@ -13,6 +13,18 @@
   </head>
   <body>
     <div id="root"><p style="font-family:system-ui;padding:24px">Loading Shifaly…</p></div>
+    <script>
+      // If the app has not started after a while (an old offline copy asking for files that no longer exist),
+      // clear the offline copy and reload once.
+      setTimeout(function () {
+        if (window.__shifaly || sessionStorage.getItem('shifaly-rescued')) return;
+        sessionStorage.setItem('shifaly-rescued', '1');
+        var sw = navigator.serviceWorker, jobs = [];
+        if (sw) jobs.push(sw.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+        if (window.caches) jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+        Promise.all(jobs).catch(function () {}).then(function () { location.reload(); });
+      }, 8000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

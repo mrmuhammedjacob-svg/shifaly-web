@@ -8,6 +8,8 @@ import './styles.css';
 import App from './App';
 
 document.documentElement.classList.add('js-reveal');
+(window as unknown as { __shifaly: boolean }).__shifaly = true;
+try { sessionStorage.removeItem('shifaly-rescued'); } catch { /* private mode */ }
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
